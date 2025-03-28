@@ -3,7 +3,7 @@
 ## FACULTAD DE INGENIERÍA  
 ### Escuela Profesional de Ingeniería de Sistemas  
 
-**Proyecto:** Aplicación para la Generación Automatizada de un Diccionario de Datos  
+## **Proyecto:** Aplicación para la Generación Automatizada de un Diccionario de Datos  
 **Curso:** Patrones de Software  
 **Docente:** Mag. Patrick Cuadros Quiroga  
 
