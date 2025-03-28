@@ -21,7 +21,7 @@
 
 | Versión | Hecha por | Revisada por | Aprobada por | Fecha | Motivo |
 |---------|-----------|--------------|--------------|-------|--------|
-| 1.0     | DFV       |              |              | 21/03/2025 | Versión Original |
+| 1.0     | DFV       |              |              | 27/03/2025 | Versión Original |
 
 ---
 
