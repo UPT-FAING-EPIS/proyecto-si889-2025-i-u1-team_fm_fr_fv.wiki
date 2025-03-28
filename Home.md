@@ -65,10 +65,7 @@
    - [Estándares de comunicación](#b-est%C3%A1ndares-de-comunicaci%C3%B3n)
    - [Estándares de cumplimiento de la plataforma](#c-est%C3%A1ndares-de-cumplimiento-de-la-plataforma)
    - [Estándares de calidad y seguridad](#d-est%C3%A1ndares-de-calidad-y-seguridad)
-10. [Conclusiones](#conclusiones)
-11. [Recomendaciones](#recomendaciones)
-12. [Bibliografía](#bibliograf%C3%ADa)
-13. [Webgrafía](#webgraf%C3%ADa)
+
 ---
 
 ## 1. Introducción  
