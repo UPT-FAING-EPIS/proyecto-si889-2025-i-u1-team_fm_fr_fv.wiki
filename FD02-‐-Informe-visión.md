@@ -171,6 +171,6 @@ El sistema permitirá la conexión con bases de datos relacionales, la extracci�
 
 ---
 
-Roadmap
-![Roadmap](https://github.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u1-team_fm_fr_fv/wiki/media/roadmap.png)
+## RoadMap:
 
+![Roadmap](./media/roadmap.png)
