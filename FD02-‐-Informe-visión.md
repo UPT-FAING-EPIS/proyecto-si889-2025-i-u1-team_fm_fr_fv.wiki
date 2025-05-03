@@ -67,17 +67,6 @@
 6. [Restricciones](#restricciones)  
 7. [Rangos de calidad](#rangos-de-calidad)  
 8. [Precedencia y Prioridad](#precedencia-y-prioridad)  
-9. [Otros requerimientos del producto](#otros-requerimientos-del-producto)  
-   a) Estándares legales  
-   b) Estándares de comunicación  
-   c) Estándares de cumplimiento de la plataforma  
-   d) Estándares de calidad y seguridad  
-10. [Conclusiones](#conclusiones)  
-11. [Recomendaciones](#recomendaciones)  
-12. [Bibliografía](#bibliografía)  
-13. [Webgrafía](#webgrafía)  
-
----
 
 ## 1. Introducción  
 
