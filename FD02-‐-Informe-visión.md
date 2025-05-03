@@ -168,3 +168,8 @@ El sistema permitirá la conexión con bases de datos relacionales, la extracci�
 - **Prioridad alta:** Generación de diccionarios de datos, compatibilidad con bases de datos y exportación de reportes.
 - **Prioridad media:** Personalización de documentos y generación de reportes avanzados.
 - **Prioridad baja:** Integración con herramientas de inteligencia de negocios y soporte para bases de datos SQL.
+
+---
+
+Roadmap
+![Roadmap](./media/roadmap.png)
